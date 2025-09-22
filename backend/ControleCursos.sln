@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.202
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F85E285D-4C5C-4C8D-8D3D-3D3D3D3D3D3}") = "ControleCursos.Api", "ControleCursos.Api\ControleCursos.Api.csproj", "{GUID_FOR_API_PROJECT}"
+EndProject
+Project("{F85E285D-4C5C-4C8D-8D3D-3D3D3D3D3D3}") = "ControleCursos.Application", "ControleCursos.Application\ControleCursos.Application.csproj", "{GUID_FOR_APPLICATION_PROJECT}"
+EndProject
+Project("{F85E285D-4C5C-4C8D-8D3D-3D3D3D3D3D3}") = "ControleCursos.Domain", "ControleCursos.Domain\ControleCursos.Domain.csproj", "{GUID_FOR_DOMAIN_PROJECT}"
+EndProject
+Project("{F85E285D-4C5C-4C8D-8D3D-3D3D3D3D3D3}") = "ControleCursos.Infrastructure", "ControleCursos.Infrastructure\ControleCursos.Infrastructure.csproj", "{GUID_FOR_INFRASTRUCTURE_PROJECT}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{GUID_FOR_API_PROJECT}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID_FOR_API_PROJECT}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID_FOR_API_PROJECT}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID_FOR_API_PROJECT}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID_FOR_APPLICATION_PROJECT}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID_FOR_APPLICATION_PROJECT}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID_FOR_APPLICATION_PROJECT}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID_FOR_APPLICATION_PROJECT}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID_FOR_DOMAIN_PROJECT}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID_FOR_DOMAIN_PROJECT}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID_FOR_DOMAIN_PROJECT}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID_FOR_DOMAIN_PROJECT}.Release|Any CPU.Build.0 = Release|Any CPU
+		{GUID_FOR_INFRASTRUCTURE_PROJECT}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{GUID_FOR_INFRASTRUCTURE_PROJECT}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{GUID_FOR_INFRASTRUCTURE_PROJECT}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{GUID_FOR_INFRASTRUCTURE_PROJECT}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
